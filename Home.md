@@ -1,1 +1,3 @@
-Welcome to the RaspberryI2C wiki!
+* [Inicio](https://github.com/AaroniSalinas/RaspberryI2C)
+* [ReadMe](https://github.com/AaroniSalinas/RaspberryI2C/blob/main/README.md)
+* [Código](https://github.com/AaroniSalinas/RaspberryI2C/wiki/)
