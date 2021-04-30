@@ -1,0 +1,1 @@
+[Raspberry + 24LC256](https://youtu.be/ZtDoHnBMmJc)
