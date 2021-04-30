@@ -103,7 +103,7 @@ for i in range(1,22):
 ```
 Una vez leídas las 20 localidades, se imprime en pantalla OLED todos los números utilizados así como el resultado final.
 ```Python
-else:
+    else:
         #Impresion en consola y en oled del resultado 
         print('Suma Par: ', sumaPar)
         lNum.insert(21,sumaPar)
